@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calcular valores de ecuacion", "Calcular valores de ecuacion.csproj", "{5A53FA33-C770-4F62-B99D-83647458B527}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A53FA33-C770-4F62-B99D-83647458B527}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A53FA33-C770-4F62-B99D-83647458B527}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A53FA33-C770-4F62-B99D-83647458B527}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A53FA33-C770-4F62-B99D-83647458B527}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45375E6C-53CD-4582-AAB8-AE87BE06DE4B}
+	EndGlobalSection
+EndGlobal
